@@ -1,0 +1,15 @@
+name: copilot-voice-avatar
+metadata:
+  template: copilot-voice-avatar
+infra:
+  provider: bicep
+  path: infra
+services:
+  frontend:
+    project: frontend
+    language: ts
+    host: staticwebapp
+  backend:
+    project: backend
+    language: csharp
+    host: appservice

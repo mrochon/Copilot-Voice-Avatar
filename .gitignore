@@ -1,0 +1,44 @@
+# Build artifacts
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+
+# Visual Studio / Rider
+.vs/
+*.user
+*.suo
+*.userprefs
+
+# Dotnet tooling
+out/
+TestResults/
+.nuget/
+*.nupkg
+.projectstate
+
+# Node / Vite
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+
+# Environment files
+.env
+.env.*
+*.secrets.json
+/appsettings.Local.json
+
+# Azure Developer CLI
+.azd/
+.azure/
+
+# Logs and diagnostics
+*.log
+logs/
+
+# OS metadata
+Thumbs.db
+.DS_Store
+.idea/
