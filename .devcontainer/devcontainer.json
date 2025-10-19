@@ -1,0 +1,21 @@
+{
+  "name": "Copilot Voice Avatar",
+  "image": "mcr.microsoft.com/devcontainers/dotnet:1-8.0",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": {
+      "version": "18"
+    },
+    "ghcr.io/devcontainers/features/azure-cli:1": {}
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-dotnettools.csharp",
+        "ms-azuretools.vscode-azurefunctions",
+        "ms-azuretools.vscode-azureresourcegroups",
+        "esbenp.prettier-vscode"
+      ]
+    }
+  },
+  "postCreateCommand": "dotnet restore ./backend && npm install --prefix ./frontend"
+}
